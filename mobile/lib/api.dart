@@ -89,9 +89,11 @@ class Api {
     await save();
   }
 
-  // send a photo (base64), get {count, points:[[x,y]...], ai}
-  static Future<Map<String, dynamic>> analyze(String imageB64) =>
-      _post("/b/analyze", {"image": imageB64}, timeout: const Duration(seconds: 60));
+  // send a photo (base64), get {count, points:[[x,y]...], ai}.
+  // region (optional) = [l,t,r,b] fractions 0..1: count only inside that box.
+  static Future<Map<String, dynamic>> analyze(String imageB64, {List<double>? region}) =>
+      _post("/b/analyze", {"image": imageB64, if (region != null) "region": region},
+          timeout: const Duration(seconds: 60));
 
   static Future<Map<String, dynamic>> saveCount({
     required String mode,
