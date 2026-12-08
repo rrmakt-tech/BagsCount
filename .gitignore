@@ -1,0 +1,10 @@
+# Flutter / Android generated (made by ci/prepare.sh, not kept in git)
+mobile/build/
+mobile/.dart_tool/
+mobile/android/
+mobile/ios/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/pubspec.lock
+__pycache__/
+*.pyc
