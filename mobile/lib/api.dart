@@ -5,8 +5,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 // Talks to the Bags Count server. The server URL is baked in but can be changed in
 // Settings (saved in prefs) in case the Cloud Run address changes.
 class Api {
-  // ⚠️ अपने Bags Count server का पता यहाँ डालें (setup.sh के आख़िर में दिखा URL)।
-  static const String defaultBase = "https://REPLACE-WITH-BAGSCOUNT-URL.a.run.app";
+  // Bags Count server (Cloud Run, project ricecheckmaster)। ज़रूरत पड़े तो login के ⚙️ से बदल सकते हैं।
+  static const String defaultBase = "https://bagscount-kvh2pw4xaa-el.a.run.app";
 
   static String base = defaultBase;
   static String token = "";
